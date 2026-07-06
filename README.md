@@ -1,16 +1,49 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# ✦ NANDINI MAHTO KAHAR ✦
 
-Currently, two official plugins are available:
+### Backend Developer · AI Explorer · AR/VR Enthusiast
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*Building ideas where technology meets imagination.*
 
-## React Compiler
+<br />
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[![GitHub](https://img.shields.io/badge/GitHub-nandinimahto65-181717?style=for-the-badge&logo=github)](https://github.com/nandinimahto65)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nandini_Mahto_Kahar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/nandini-mahto-kahar/)
+[![Instagram](https://img.shields.io/badge/Instagram-nan__aur__tumm-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/nan_aur_tumm)
+[![Devfolio](https://img.shields.io/badge/Devfolio-Nan03-3770FF?style=for-the-badge)](https://devfolio.co/@Nan03)
 
-## Expanding the Oxlint configuration
+<br />
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+> **Not just a portfolio. A little corner of the internet where code, curiosity and chaos meet.**
+
+</div>
+
+---
+
+## ✦ About This Portfolio
+
+This is my personal developer portfolio — designed and built to represent who I am beyond a list of technologies.
+
+It brings together my work in **Backend Development, Artificial Intelligence, Blockchain, AR/VR and Game Development**, along with the projects and ideas I build while exploring new corners of technology.
+
+The experience is designed to feel minimal, cinematic and alive — with smooth transitions, interactive elements and a little bit of chaos.
+
+---
+
+## ✦ Meet Nandini
+
+I'm **Nandini Mahto Kahar**, a B.Tech Information Technology student at **Asansol Engineering College**.
+
+I love turning ambitious ideas into real digital experiences. My world moves between backend systems, artificial intelligence, immersive technology, hackathons and tech communities.
+
+One day I'm building an API.
+
+The next, I'm experimenting with AI.
+
+And somewhere in between, I'm probably organizing a hackathon or wondering what else I can build.
+
+```txt
+Currently exploring  →  AI · Backend · AR/VR · Game Development
+Currently building   →  Things that probably started as "what if..."
+Currently learning   →  Always something new
